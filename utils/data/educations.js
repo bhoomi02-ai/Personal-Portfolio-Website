@@ -1,7 +1,7 @@
 export const educations = [
   {
     id: 1,
-    title: "Master of Science in Artificial Intelligence",
+    title: "Master of Science in Artificial Intelligence | GPA: 4.0/4.0",
     duration: "Sep 2026 - Dec 2027",
     institution: "Northeastern University, Boston, MA",
   },

@@ -12,12 +12,11 @@ const inter = Inter({ subsets: ["latin"] });
 export const metadata = {
   title: "Portfolio of Bhoomika Monthy Rajashekar",
   description:
-  "This is the portfolio of Bhoomika Monthy Rajashekar. I am an AI enthusiast with a passion for developing intelligent solutions.",
+  "AI/ML, Generative AI and Data Science portfolio of Bhoomika Monthy Rajashekar, M.S. Artificial Intelligence student at Northeastern University.",
   icons: {
-    icon: 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg"/>',
-    shortcut: 'data:,',
-    apple: 'data:,',
-  },
+  icon: "/favicon.ico",
+  shortcut: "/favicon.ico",
+},
 };
 
 export default function RootLayout({ children }) {

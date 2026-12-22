@@ -65,6 +65,7 @@ function Experience() {
                           <p className="text-sm sm:text-base text-[#58473B]">
                             {experience.company}
                           </p>
+                          <ul className="mt-3 list-disc pl-4 space-y-1 text-sm text-[#58473B]">{experience.details?.map(detail => <li key={detail}>{detail}</li>)}</ul>
                         </div>
                       </div>
                     </div>

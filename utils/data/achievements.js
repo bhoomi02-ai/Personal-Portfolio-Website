@@ -40,8 +40,8 @@ export const achievementsData = [
     category: 'leaderships',
     title: 'Graduate Student Ambassador',
     organization: 'Boston University',
-    date: 'Sep 2025 – Present',
-    description: 'Elected as a Graduate Student Ambassador for Boston University\'s Graduate Remote Scholars (GRS) program. Represent and advocate for the graduate student community through outreach, mentorship, and campus engagement initiatives — serving as a point of connection between incoming students and university resources.',
+    date: 'Former role',
+    description: 'Elected as a Graduate Student Ambassador for Boston University\'s Graduate Remote Scholars (GRS) program. Represented and advocated for the graduate student community through outreach, mentorship, and campus engagement initiatives — serving as a point of connection between incoming students and university resources.',
   },
 
   // ─── RESEARCH PAPERS ─────────────────────────────────────────────────────
